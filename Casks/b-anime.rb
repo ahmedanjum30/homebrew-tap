@@ -1,6 +1,6 @@
 cask "b-anime" do
-  version "0.5.3"
-  sha256 "1d51d6c8a10bdc55c3d1dcb5d106914ec91a7380dcf12651220d402a46687fe6"
+  version "0.5.4"
+  sha256 "5c2e9a43913cd031b9d477b8ede2137b2e1c27017550199716e2d292bf7cd74a"
 
   url "https://github.com/ahmedanjum30/B-Anime/releases/download/v#{version}/B-Anime-#{version}-macos.zip"
   name "B-Anime"
