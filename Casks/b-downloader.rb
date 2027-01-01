@@ -1,6 +1,6 @@
 cask "b-downloader" do
-  version "1.5.8"
-  sha256 "8d0015b4644ed19915cfe315297c77b0cbd3063c0e727c82121fb97cc4a79e02"
+  version "1.5.9"
+  sha256 "b0dc071f4e099b5d5cbd28ee2dec535a8f13940ff26c12561d739f2d5ad63d32"
 
   url "https://github.com/ahmedanjum30/B-Downloader/releases/download/v#{version}/B-Downloader-#{version}-macos.zip"
   name "B-Downloader"
